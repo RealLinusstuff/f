@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fetch Request Example</title>
+</head>
+<body>
+  <h1>Check the Browser Console</h1>
+  <p>Open Developer Tools (F12 or Cmd+Option+I) and look at the Console tab to see the output.</p>
+
+  <script>
+    const url = "https://f-nine-navy.vercel.app/https://example.com?param1=value1&param2=value2";
+
+    fetch(url)
+      .then((res) => res.text())
+      .then(console.log.bind(console))
+      .catch(console.error.bind(console));
+  </script>
+</body>
+</html>
